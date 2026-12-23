@@ -111,7 +111,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -233,7 +234,7 @@
       "pdf-plus:PDF++: Toggle auto-paste": false
     }
   },
-  "active": "87e1a351eddc6ddc",
+  "active": "0b18fd124dea394f",
   "lastOpenFiles": [
     "Plan.md",
     "References/ARM7TDMI Technical Reference Manual.pdf",
