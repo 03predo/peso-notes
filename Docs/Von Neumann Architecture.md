@@ -1,0 +1,1 @@
+A computer consists of two fundamental parts: There is a processor, which loads and executes program instructions, and there is memory which holds both the instructions and data. Also known as the Princeton architecture as it was developed there.

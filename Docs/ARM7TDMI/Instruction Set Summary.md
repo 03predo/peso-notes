@@ -1,0 +1,1 @@
+Go through all of the supported instructions from the [[ARM7TDMI Technical Reference Manual.pdf]] and use the definitions from the [[ARM Architectural Reference Manual.pdf]] to create a good instruction set summary for the ARM7TDMI
